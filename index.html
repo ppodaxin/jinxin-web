@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinxin Chen | Bass-Baritone 陈锦鑫</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #cca550; --bg: #0a0a0a; --text: #f0f0f0; --muted: #888; }
+        * { box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: 'Noto Serif SC', serif; margin: 0; scroll-behavior: smooth; }
+        
+        /* Hero Section */
+        .hero { 
+            height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1514320298324-a4a2787eafc9?q=80&w=2070&auto=format&fit=crop'); /* 占位图，稍后换成你的照片 */
+            background-size: cover; background-position: center; text-align: center; padding: 20px;
+        }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--gold); margin: 0; letter-spacing: 5px; }
+        .hero p { font-size: 1.5rem; letter-spacing: 3px; color: #ccc; text-transform: uppercase; }
+
+        /* Content */
+        .container { max-width: 900px; margin: 0 auto; padding: 80px 20px; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--gold); text-align: center; margin-bottom: 50px; border-bottom: 1px solid #333; padding-bottom: 20px; }
+        
+        .bio-block { margin-bottom: 60px; }
+        .zh { font-size: 1.1rem; line-height: 2; margin-bottom: 15px; text-align: justify; }
+        .en { font-size: 1rem; color: var(--muted); font-style: italic; line-height: 1.8; text-align: justify; margin-bottom: 40px; }
+
+        /* Resume List */
+        .resume-item { display: flex; justify-content: space-between; border-bottom: 1px solid #222; padding: 15px 0; align-items: baseline; }
+        .role { color: var(--gold); font-weight: bold; flex: 1; }
+        .opera { flex: 1; font-style: italic; padding: 0 10px; }
+        .venue { flex: 1; text-align: right; color: var(--muted); font-size: 0.9rem; }
+
+        /* Contact */
+        .contact { text-align: center; padding: 60px 20px; background: #111; }
+        .btn { display: inline-block; padding: 15px 40px; border: 1px solid var(--gold); color: var(--gold); text-decoration: none; transition: 0.3s; margin-top: 20px; }
+        .btn:hover { background: var(--gold); color: #000; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .resume-item { flex-direction: column; gap: 5px; }
+            .venue { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>JINXIN CHEN</h1>
+        <p>Bass-Baritone | 低男中音</p>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Biography</h2>
+        <div class="bio-block">
+            <div class="zh">陈锦鑫，旅欧优秀低男中音歌唱家，常驻奥地利维也纳。他即将在 2025-2026 演出季登台世界顶级的<b>维也纳国家歌剧院 (Wiener Staatsoper)</b>。</div>
+            <div class="en">Jinxin Chen is an acclaimed Bass-Baritone based in Vienna. He is slated to perform at the prestigious <b>Vienna State Opera</b> during the 2025-2026 season.</div>
+            
+            <div class="zh">他先后毕业于中央音乐学院、东京艺术大学，并获维也纳音乐与表演艺术大学（mdW）歌剧硕士。曾入围 BBC 卡迪夫世界歌手大赛三轮。</div>
+            <div class="en">A graduate of CCOM, Tokyo University of the Arts, and mdW, he was a Round 3 finalist in the BBC Cardiff Singer of the World 2021.</div>
+        </div>
+
+        <h2 class="section-title">Stage Highlights</h2>
+        <div class="resume-item">
+            <span class="role">Gefangener</span><span class="opera">Fidelio</span><span class="venue">Vienna State Opera (25-26)</span>
+        </div>
+        <div class="resume-item">
+            <span class="role">Vier Kellner</span><span class="opera">Der Rosenkavalier</span><span class="venue">Vienna State Opera</span>
+        </div>
+        <div class="resume-item">
+            <span class="role">Dottore</span><span class="opera">La Traviata</span><span class="venue">Slovak National Theatre</span>
+        </div>
+        <div class="resume-item">
+            <span class="role">Bass Soloist</span><span class="opera">Symphony No. 9</span><span class="venue">Tokyo University of the Arts</span>
+        </div>
+    </div>
+
+    <section class="contact">
+        <h2 style="color:var(--gold)">Contact</h2>
+        <p>jinxinchenbr@gmail.com</p>
+        <a href="mailto:jinxinchenbr@gmail.com" class="btn">EMAIL ME</a>
+    </section>
+
+    <footer style="text-align:center; padding: 40px; color: #444; font-size: 0.8rem;">
+        &copy; 2026 Jinxin Chen. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
